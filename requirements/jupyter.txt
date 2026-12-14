@@ -4,7 +4,7 @@
 #
 #    pip-compile jupyter.in
 #
-anyio==3.3.1
+anyio==4.14.2
     # via jupyter-server
 argon2-cffi==21.1.0
     # via
@@ -16,7 +16,7 @@ babel==2.9.1
     # via jupyterlab-server
 backcall==0.2.0
     # via ipython
-bleach==4.1.0
+beautifulsoup4==4.15.0
     # via nbconvert
 certifi==2021.5.30
     # via requests
@@ -34,13 +34,14 @@ entrypoints==0.3
     # via
     #   jupyter-client
     #   jupyterlab-server
-    #   nbconvert
+fastjsonschema==2.22.3
+    # via nbformat
 idna==3.2
     # via
     #   anyio
     #   requests
 ipychart==0.2.2
-    # via -r jupyter.in
+    # via -r requirements/jupyter.in
 ipykernel==6.4.1
     # via
     #   ipywidgets
@@ -54,8 +55,6 @@ ipython-genutils==0.2.0
     # via
     #   ipykernel
     #   ipywidgets
-    #   jupyter-server
-    #   nbformat
     #   notebook
 ipywidgets==7.6.5
     # via ipychart
@@ -90,13 +89,13 @@ jupyter-core==4.7.1
     #   nbconvert
     #   nbformat
     #   notebook
-jupyter-server==1.11.0
+jupyter-server==1.16.0
     # via
     #   jupyterlab
     #   jupyterlab-server
     #   nbclassic
 jupyterlab==3.1.11
-    # via -r jupyter.in
+    # via -r requirements/jupyter.in
 jupyterlab-pygments==0.1.2
     # via nbconvert
 jupyterlab-server==2.8.1
@@ -104,22 +103,24 @@ jupyterlab-server==2.8.1
 jupyterlab-widgets==1.0.2
     # via ipywidgets
 markupsafe==2.0.1
-    # via jinja2
+    # via
+    #   jinja2
+    #   nbconvert
 matplotlib-inline==0.1.3
     # via
     #   ipykernel
     #   ipython
-mistune==0.8.4
+mistune==3.4.0
     # via nbconvert
 nbclassic==0.3.1
     # via jupyterlab
 nbclient==0.5.4
     # via nbconvert
-nbconvert==6.1.0
+nbconvert==7.18.0
     # via
     #   jupyter-server
     #   notebook
-nbformat==5.1.3
+nbformat==5.10.3
     # via
     #   ipywidgets
     #   jupyter-server
@@ -142,9 +143,10 @@ numpy==1.21.2
     #   scipy
 packaging==21.0
     # via
-    #   bleach
+    #   jupyter-server
     #   jupyterlab
     #   jupyterlab-server
+    #   nbconvert
 pandas==1.3.3
     # via ipychart
 pandocfilters==1.5.0
@@ -192,11 +194,7 @@ pyzmq==22.2.1
     #   jupyter-server
     #   notebook
 requests==2.26.0
-    # via
-    #   jupyterlab-server
-    #   requests-unixsocket
-requests-unixsocket==0.2.0
-    # via jupyter-server
+    # via jupyterlab-server
 scikit-learn==0.24.2
     # via ipychart
 scipy==1.7.1
@@ -205,19 +203,20 @@ send2trash==1.8.0
     # via
     #   jupyter-server
     #   notebook
+setuptools==84.2.1
+    # via
+    #   ipython
+    #   jsonschema
 six==1.16.0
     # via
-    #   bleach
     #   jsonschema
     #   python-dateutil
-sniffio==1.2.0
-    # via anyio
+soupsieve==4.1.5
+    # via beautifulsoup4
 terminado==0.12.1
     # via
     #   jupyter-server
     #   notebook
-testpath==0.5.0
-    # via nbconvert
 threadpoolctl==2.2.0
     # via scikit-learn
 tornado==6.1
@@ -242,18 +241,17 @@ traitlets==5.1.0
     #   nbconvert
     #   nbformat
     #   notebook
-urllib3==1.26.6
+turbohtml==1.17.2
+    # via nbconvert
+typing-extensions==4.16.0
     # via
-    #   requests
-    #   requests-unixsocket
+    #   anyio
+    #   beautifulsoup4
+urllib3==1.26.6
+    # via requests
 wcwidth==0.2.5
     # via prompt-toolkit
-webencodings==0.5.1
-    # via bleach
 websocket-client==1.2.1
     # via jupyter-server
 widgetsnbextension==3.5.1
     # via ipywidgets
-
-# The following packages are considered to be unsafe in a requirements file:
-# setuptools
