@@ -35,12 +35,12 @@ entrypoints==0.3
     #   jupyter-client
     #   jupyterlab-server
     #   nbconvert
-idna==3.2
+idna==3.15
     # via
     #   anyio
     #   requests
 ipychart==0.2.2
-    # via -r jupyter.in
+    # via -r requirements/jupyter.in
 ipykernel==6.4.1
     # via
     #   ipywidgets
@@ -96,7 +96,7 @@ jupyter-server==1.11.0
     #   jupyterlab-server
     #   nbclassic
 jupyterlab==3.1.11
-    # via -r jupyter.in
+    # via -r requirements/jupyter.in
 jupyterlab-pygments==0.1.2
     # via nbconvert
 jupyterlab-server==2.8.1
@@ -205,6 +205,10 @@ send2trash==1.8.0
     # via
     #   jupyter-server
     #   notebook
+setuptools==84.2.1
+    # via
+    #   ipython
+    #   jsonschema
 six==1.16.0
     # via
     #   bleach
@@ -254,6 +258,3 @@ websocket-client==1.2.1
     # via jupyter-server
 widgetsnbextension==3.5.1
     # via ipywidgets
-
-# The following packages are considered to be unsafe in a requirements file:
-# setuptools
